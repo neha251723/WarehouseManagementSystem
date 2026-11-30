@@ -1,0 +1,4 @@
+{
+  "builds": [{ "src": "wms/wsgi.py", "use": "@vercel/python" }],
+  "routes": [{ "src": "/(.*)", "dest": "wms/wsgi.py" }]
+}
